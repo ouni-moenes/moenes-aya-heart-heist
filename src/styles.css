@@ -1,0 +1,147 @@
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@source "../src";
+@custom-variant dark (&:is(.dark *));
+@theme inline {
+  --font-sans: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--secondary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--foreground);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--primary);
+  --color-gold: var(--gold);
+  --color-lavender: var(--lavender);
+  --color-destructive: var(--primary);
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+:root {
+  --background: oklch(.982 .009 35);
+  --foreground: oklch(.36 .043 13);
+  --primary: oklch(.61 .13 9);
+  --primary-foreground: oklch(.995 .005 35);
+  --card: oklch(.995 .005 35);
+  --secondary: oklch(.947 .024 15);
+  --muted-foreground: oklch(.57 .04 20);
+  --accent: oklch(.921 .034 15);
+  --border: oklch(.893 .028 25);
+  --gold: oklch(.68 .085 75);
+  --lavender: oklch(.76 .06 303);
+  --garden: oklch(.79 .055 135);
+  --shadow-romantic: 0 7px 26px color-mix(in oklab, var(--primary) 22%, transparent);
+  --wash: radial-gradient(ellipse at 50% 40%, var(--card), transparent 70%);
+}
+* { border-color: var(--border); }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-sans); letter-spacing: 0; }
+button, a, [role=button] { -webkit-tap-highlight-color: transparent; }
+.gift-page { min-height: 100svh; position: relative; overflow: hidden; background-image: var(--wash); }
+.gift-header { height: 96px; max-width: 1160px; margin: auto; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; position: relative; z-index: 3; }
+.gift-brand { display: flex; align-items: center; gap: 11px; font-family: var(--font-display); font-style: italic; font-size: 20px; }
+.gift-brand svg { width: 19px; color: var(--primary); }
+.gift-dedication { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; color: var(--muted-foreground); }
+.gift-main { min-height: calc(100svh - 188px); position: relative; display: grid; place-items: center; padding: 15px 24px 30px; }
+.gift-screen { width: 100%; max-width: 720px; text-align: center; position: relative; z-index: 2; }
+.eyebrow { display: flex; align-items: center; justify-content: center; gap: 12px; color: var(--gold); font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 19px; }
+.eyebrow::before, .eyebrow::after { content: ''; width: 28px; height: 1px; background: var(--border); }
+.gift-title { font-family: var(--font-display); font-weight: 400; font-size: 60px; line-height: 1.2; margin: 0; }
+.gift-title em { color: var(--primary); font-weight: 400; }
+.gift-subtitle { color: var(--muted-foreground); font-size: 13px; font-weight: 300; line-height: 1.9; margin: 19px 0 0; }
+.letter-art { width: 310px; height: 260px; object-fit: cover; object-position: center 64%; display: block; margin: 6px auto 9px; mix-blend-mode: multiply; }
+.gift-button { height: 52px; padding: 0 34px; border-radius: 6px; box-shadow: var(--shadow-romantic); font-size: 13px; font-weight: 500; transition: transform .2s, background .2s; }
+.gift-button:hover { transform: translateY(-2px); }
+.signature { font-family: var(--font-display); font-style: italic; font-size: 14px; color: var(--muted-foreground); margin: 19px 0 0; }
+.gift-footer { height: 92px; position: relative; z-index: 3; display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 15px; }
+.story-dots { display: flex; align-items: center; gap: 10px; }
+.story-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--border); transition: all .4s; }
+.story-dot.active { width: 22px; border-radius: 4px; background: var(--primary); }
+.footer-note { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--muted-foreground); letter-spacing: 1px; }
+.footer-note svg { width: 10px; height: 10px; }
+.floating-decoration { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.floating-heart { position: absolute; color: var(--primary); opacity: .14; animation: float 9s ease-in-out infinite; }
+.floating-heart:nth-child(1) { left: 9%; top: 22%; width: 26px; }
+.floating-heart:nth-child(2) { right: 12%; top: 30%; width: 18px; animation-delay: -3s; }
+.floating-heart:nth-child(3) { left: 18%; bottom: 22%; width: 16px; animation-delay: -5s; }
+.floating-heart:nth-child(4) { right: 20%; bottom: 17%; width: 26px; animation-delay: -2s; }
+.sparkle { position: absolute; color: var(--gold); opacity: .4; width: 14px; animation: twinkle 4s ease-in-out infinite; }
+.sparkle:nth-child(5) { left: 22%; top: 39%; }
+.sparkle:nth-child(6) { right: 25%; top: 17%; animation-delay: -2s; }
+.sparkle:nth-child(7) { left: 7%; bottom: 13%; animation-delay: -1s; }
+.sparkle:nth-child(8) { right: 8%; bottom: 34%; }
+.game-screen { max-width: 580px; }
+.game-screen .gift-title { font-size: 41px; }
+.heart-meter { display: flex; justify-content: center; gap: 7px; margin: 22px 0 8px; color: var(--border); }
+.heart-meter svg { width: 18px; transition: color .2s, transform .2s; }
+.heart-meter .collected { color: var(--primary); transform: scale(1.08); }
+.progress-label { font-size: 10px; color: var(--muted-foreground); }
+.garden-game { position: relative; height: 300px; margin-top: 14px; overflow: hidden; touch-action: none; border-bottom: 1px solid var(--border); background: linear-gradient(to bottom, transparent 55%, color-mix(in oklab, var(--garden) 10%, var(--background))); }
+.falling-item { position: absolute; top: 0; width: 45px; height: 45px; font-size: 26px; z-index: 4; background: transparent; border: 0; box-shadow: none; padding: 0; color: var(--primary); }
+.falling-item svg { width: 28px; height: 28px; }
+.path { position: absolute; bottom: 0; height: 30px; width: 100%; border-top: 1px dashed var(--border); background: var(--secondary); }
+.garden-flower { position: absolute; bottom: 21px; font-size: 25px; }
+.garden-flower.left { left: 8%; } .garden-flower.right { right: 9%; }
+.walking-couple { position: absolute; bottom: 12px; width: 84px; margin-left: -42px; font-size: 39px; z-index: 5; pointer-events: none; }
+.couple-label { display: block; font-size: 9px; color: var(--muted-foreground); margin-top: 4px; }
+.memory-message { font-family: var(--font-display); font-style: italic; font-size: 17px; color: var(--muted-foreground); height: 48px; margin: 17px 0 0; }
+.question-screen { max-width: 670px; }
+.question-heart { width: 34px; height: 34px; color: var(--primary); margin: 0 auto 24px; }
+.love-quote { font-family: var(--font-display); font-size: 26px; line-height: 1.7; min-height: 186px; margin: 0 auto 30px; max-width: 600px; }
+.typing-cursor { border-right: 1px solid var(--primary); animation: twinkle 1s infinite; }
+.question-screen .gift-title { font-size: 48px; }
+.answer-row { margin: 31px auto 0; display: flex; justify-content: center; align-items: center; gap: 26px; min-height: 72px; }
+.no-character { width: 80px; height: 44px; display: grid; place-items: center; background: var(--secondary); border: 1px solid var(--border); border-radius: 6px; font-size: 13px; color: var(--muted-foreground); touch-action: none; user-select: none; z-index: 10; }
+.no-character.running { position: fixed; width: 44px; height: 34px; font-size: 10px; background: transparent; border: 0; }
+.no-body { position: relative; width: 100%; height: 100%; display: grid; place-items: center; }
+.running .no-body { background: var(--secondary); border: 1px solid var(--border); border-radius: 12px; padding-top: 9px; }
+.dashing .no-body { animation: cute-dash .3s ease-in-out infinite; }
+.no-eyes { position: absolute; top: 8px; left: 13px; width: 3px; height: 4px; border-radius: 50%; background: var(--foreground); box-shadow: 12px 0 var(--foreground); }
+.no-cheek { position: absolute; top: 16px; width: 6px; height: 3px; border-radius: 50%; background: var(--primary); opacity: .4; }
+.no-cheek.left { left: 5px; } .no-cheek.right { right: 5px; }
+.no-arm { position: absolute; top: 20px; width: 10px; height: 2px; background: var(--foreground); }
+.no-arm.left { left: -8px; transform: rotate(-30deg); } .no-arm.right { right: -8px; transform: rotate(30deg); }
+.dashing .no-arm { animation: arm-swing .3s infinite alternate; }
+.no-dust { position: absolute; left: -16px; bottom: -8px; color: var(--gold); opacity: 0; }
+.dashing .no-dust { animation: dash-dust .5s infinite; }
+.no-leg { position: absolute; top: 31px; height: 14px; width: 2px; background: var(--foreground); transform-origin: top; }
+.dashing .no-leg { animation: run .18s infinite alternate; }
+.no-leg.left { left: 12px; } .no-leg.right { right: 12px; animation-delay: -.18s; }
+.no-leg::after { content: ''; position: absolute; bottom: -1px; left: -2px; width: 8px; height: 4px; border-radius: 3px; background: var(--foreground); }
+.eep { position: absolute; top: -25px; font-family: var(--font-display); font-style: italic; color: var(--primary); font-size: 13px; }
+.celebration .gift-title { font-size: 54px; }
+.promise { font-family: var(--font-display); font-size: 22px; line-height: 1.7; max-width: 480px; margin: 22px auto; }
+.celebration-icon { margin: 0 auto 30px; color: var(--primary); width: 68px; height: 68px; animation: heartbeat 2s infinite; }
+.replay-button { margin-top: 28px; font-size: 11px; }
+.confetti { position: fixed; inset: 0; pointer-events: none; z-index: 20; overflow: hidden; }
+.confetti-heart { position: absolute; top: -30px; color: var(--primary); }
+.confetti-heart:nth-child(3n) { color: var(--gold); } .confetti-heart:nth-child(3n + 1) { color: var(--lavender); }
+.firework { position: absolute; color: var(--gold); width: 70px; height: 70px; }
+@keyframes float { 0%,100% { transform: translateY(0) rotate(-10deg); } 50% { transform: translateY(-18px) rotate(8deg); } }
+@keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: .8; } }
+@keyframes heartbeat { 0%,100% { transform: scale(1); } 40% { transform: scale(1.08); } }
+@keyframes run { from { transform: rotate(-35deg); } to { transform: rotate(35deg); } }
+@keyframes cute-dash { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-5px) rotate(5deg); } }
+@keyframes arm-swing { from { transform: rotate(-35deg); } to { transform: rotate(35deg); } }
+@keyframes dash-dust { from { opacity: .7; transform: translateX(0) scale(.7); } to { opacity: 0; transform: translateX(-14px) scale(1.3); } }
+@media(min-width: 768px) and (min-height: 900px) { .gift-main { min-height: calc(100svh - 210px); } .letter-art { width: 360px; height: 290px; margin-top: 10px; margin-bottom: 12px; } }
+@media(max-width: 600px) {
+ .gift-header { height: 74px; padding: 0 22px; } .gift-brand { font-size: 18px; } .gift-dedication { font-size: 8px; letter-spacing: 1.4px; }
+ .gift-main { min-height: calc(100svh - 158px); padding: 18px 22px 24px; } .gift-title { font-size: 43px; } .gift-subtitle { font-size: 11px; margin-top: 14px; }
+ .letter-art { width: 275px; height: 227px; margin: 5px auto; } .eyebrow { font-size: 8px; margin-bottom: 17px; }
+ .gift-footer { height: 84px; } .gift-button { height: 49px; } .signature { font-size: 13px; }
+ .game-screen .gift-title { font-size: 32px; } .garden-game { height: 290px; } .memory-message { font-size: 15px; }
+ .love-quote { font-size: 21px; min-height: 220px; line-height: 1.7; } .question-screen .gift-title { font-size: 38px; }
+ .celebration .gift-title { font-size: 42px; } .promise { font-size: 20px; }
+}
+@media(prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
