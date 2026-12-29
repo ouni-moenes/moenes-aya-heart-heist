@@ -78,17 +78,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Just for you · A little love letter" },
-      { name: "description", content: "A little love letter, a favorite memory, and one heartfelt question." },
-      { property: "og:title", content: "Just for you · A little love letter" },
-      { property: "og:description", content: "A little love letter, a favorite memory, and one heartfelt question." },
+      { title: "A little surprise for Aya" },
+      {
+        name: "description",
+        content: "A tiny gift and a very soft bunny, made with love for Aya.",
+      },
+      { property: "og:title", content: "A little surprise for Aya" },
+      {
+        property: "og:description",
+        content: "A tiny gift and a very soft bunny, made with love for Aya.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
