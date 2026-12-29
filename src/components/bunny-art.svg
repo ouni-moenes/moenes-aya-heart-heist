@@ -1,0 +1,97 @@
+<svg class="garden-art" role="group" aria-label="A lively little bunny. Touch its nose, ears, paws, or fluffy belly." viewBox="0 0 900 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs>
+        <linearGradient id="ground" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#dce8d7"/><stop offset="1" stop-color="#c7ddcb"/></linearGradient>
+        <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#de9ca6"/><stop offset="1" stop-color="#c77e8d"/></linearGradient>
+        <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0bdba"/><stop offset="1" stop-color="#d9919d"/></linearGradient>
+        <linearGradient id="ear" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c8c4"/><stop offset="1" stop-color="#e8a4a9"/></linearGradient>
+        <linearGradient id="fur" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fffefa"/><stop offset=".63" stop-color="#f6f0e8"/><stop offset="1" stop-color="#e7d9cc"/></linearGradient>
+        <radialGradient id="cheek"><stop stop-color="#e99fa4" stop-opacity=".58"/><stop offset="1" stop-color="#e99fa4" stop-opacity="0"/></radialGradient>
+        <radialGradient id="bodyShade"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#eadfd4"/></radialGradient>
+        <filter id="softShadow" x="-40%" y="-40%" width="180%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+        <filter id="smallShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+      </defs>
+      <ellipse cx="450" cy="592" rx="254" ry="54" fill="#839c84" opacity=".13" filter="url(#softShadow)"/>
+      <path d="M0 562 C150 535 229 565 344 550 C515 527 626 572 900 535 L900 720 L0 720Z" fill="url(#ground)" opacity=".64"/>
+      <path d="M0 620 C163 590 258 627 397 606 C569 579 690 634 900 586 L900 720 L0 720Z" fill="#d0e2d2" opacity=".65"/>
+      <g class="back-flowers" opacity=".75">
+        <path d="M142 604q-6-38 4-68m-3 49q-18-20-29-19m31 5q13-21 22-21" fill="none" stroke="#92b18e" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="147" cy="531" r="5" fill="#f8f5ed"/><circle cx="137" cy="532" r="5" fill="#f8f5ed"/><circle cx="143" cy="523" r="5" fill="#f8f5ed"/><circle cx="152" cy="526" r="5" fill="#f8f5ed"/><circle cx="145" cy="529" r="3" fill="#e8c985"/>
+        <path d="M747 605q7-43-5-67m5 46q18-17 29-15m-31 7q-11-22-22-24" fill="none" stroke="#92b18e" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="742" cy="532" r="5" fill="#fffaf1"/><circle cx="732" cy="529" r="5" fill="#fffaf1"/><circle cx="739" cy="522" r="5" fill="#fffaf1"/><circle cx="748" cy="524" r="5" fill="#fffaf1"/><circle cx="741" cy="528" r="3" fill="#e8c985"/>
+      </g>
+      <g class="front-grass" fill="none" stroke="#94b397" stroke-linecap="round" opacity=".48">
+        <path d="M260 650q-13-29-7-48m-1 48q10-28 26-34m364 41q17-31 12-49m0 49q-10-23-25-28" stroke-width="3"/>
+        <path d="M197 670q-4-22-18-30m508 35q8-20 24-27" stroke-width="2"/>
+      </g>
+      <ellipse class="bunny-shadow" cx="451" cy="601" rx="123" ry="22" fill="#8b9f88" opacity=".2" filter="url(#smallShadow)"/>
+
+      <g id="gift" class="gift">
+        <ellipse cx="450" cy="569" rx="89" ry="15" fill="#889b83" opacity=".18" filter="url(#smallShadow)"/>
+        <path d="M367 458h166v112H367z" fill="url(#box)"/>
+        <path d="M367 458h166v17H367z" fill="#edb8b8" opacity=".75"/>
+        <path d="M438 458h27v112h-27z" fill="#f4d9bc" opacity=".92"/>
+        <g class="gift-lid">
+        <path d="M351 435h198v34H351z" rx="8" fill="url(#lid)"/>
+        <path d="M438 435h27v34h-27z" fill="#f6e2c8"/>
+        <path class="bow-loop left-loop" d="M451 433c-32-5-57-31-43-42 11-9 37 13 46 39" fill="none" stroke="#b96d7b" stroke-width="9" stroke-linecap="round"/>
+        <path class="bow-loop right-loop" d="M452 433c31-7 52-34 39-43-12-7-35 15-42 40" fill="none" stroke="#b96d7b" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="452" cy="432" r="8" fill="#b96d7b"/>
+        </g>
+        <path d="M383 492v60m134-60v60" stroke="#bb7180" stroke-width="1.4" opacity=".24"/>
+        <path d="M381 483h18" stroke="#f8d7cf" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+      </g>
+
+      <g id="bunny" class="bunny" role="img" aria-label="A soft little bunny. Touch its nose, ears, or give it a gentle pet.">
+        <g class="ears">
+          <path class="ear ear-left" d="M405 295C383 238 366 151 393 116c21-27 49 8 55 54 6 46-4 97-14 133z" fill="url(#fur)" stroke="#e6d8ce" stroke-width="2"/>
+          <path d="M407 271c-16-48-28-119-9-148 13-20 28 9 32 46 5 38-2 74-9 101z" fill="url(#ear)" opacity=".9"/>
+          <path class="ear ear-right" d="M469 296c-2-52 5-131 35-158 25-22 44 16 37 61-7 47-29 91-52 113z" fill="url(#fur)" stroke="#e6d8ce" stroke-width="2"/>
+          <path d="M478 272c2-43 9-102 28-124 18-16 24 14 16 49-8 34-22 61-37 75z" fill="url(#ear)" opacity=".9"/>
+        </g>
+        <ellipse cx="449" cy="520" rx="92" ry="100" fill="url(#bodyShade)" stroke="#e7dcd2" stroke-width="2"/>
+        <ellipse cx="453" cy="535" rx="48" ry="64" fill="#fffdf8" opacity=".68"/>
+        <path d="M377 508c-35-9-44 20-29 38 13 16 36 5 48-9" fill="url(#fur)" stroke="#e7dcd2" stroke-width="2"/>
+        <circle cx="535" cy="527" r="24" fill="url(#fur)" stroke="#e7dcd2" stroke-width="2"/>
+        <ellipse cx="412" cy="604" rx="39" ry="20" fill="url(#fur)" stroke="#e7dcd2" stroke-width="2"/>
+        <ellipse class="paw-right" cx="487" cy="605" rx="39" ry="20" fill="url(#fur)" stroke="#e7dcd2" stroke-width="2"/>
+        <path d="M395 604q16-10 33 0m41 0q16-10 33 0" stroke="#d6c5b9" fill="none" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        <g class="head">
+          <ellipse cx="450" cy="368" rx="94" ry="83" fill="url(#fur)" stroke="#e7dcd2" stroke-width="2"/>
+          <path d="M399 327q21-25 44-17m11 0q25-9 48 16" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+          <path d="M416 308q15-20 29-15m13 0q17-5 27 10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".58"/>
+          <ellipse cx="415" cy="383" rx="21" ry="14" fill="url(#cheek)"/>
+          <ellipse cx="485" cy="383" rx="21" ry="14" fill="url(#cheek)"/>
+          <g class="eyes">
+            <ellipse class="eye" cx="423" cy="359" rx="5.6" ry="8.8" fill="#66524d"/>
+            <ellipse class="eye" cx="477" cy="359" rx="5.6" ry="8.8" fill="#66524d"/>
+            <circle cx="424.5" cy="356" r="2" fill="#fff"/><circle cx="478.5" cy="356" r="2" fill="#fff"/>
+            <path class="closed-eye" d="M414 361q9 8 18 0m37 0q9 8 18 0" fill="none" stroke="#806962" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+          <g class="nose-mouth">
+            <path d="M442 378q8-8 16 0q-1 8-8 9q-7-1-8-9" fill="#d78f98"/>
+            <path d="M450 387v7m0 0q-7 9-15 2m15-2q7 9 15 2" fill="none" stroke="#91756e" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M406 377q-19-7-30-4m31 10q-18 1-27 8m164-14q19-7 30-4m-31 10q18 1 27 8" fill="none" stroke="#c5aba0" stroke-width="1.7" stroke-linecap="round" opacity=".72"/>
+          </g>
+          <path d="M449 306q-9 16 0 22 8-10 0-22m-19 4q-7 13 0 17 7-9 0-17m36 0q-6 12 0 16 7-8 0-16" fill="#fff" opacity=".66"/>
+          <g class="sneeze-puffs" fill="#fff" stroke="#ead7cf" stroke-width="1.4">
+            <circle cx="545" cy="363" r="10"/><circle cx="559" cy="349" r="6"/><circle cx="565" cy="370" r="5"/>
+            <path d="M574 345l5-8m3 20 9-2m-25 35 5 7" fill="none" stroke="#e1aeb0" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </g>
+        <path class="purr-ring ring-one" d="M548 440q22 16 0 32m8-41q34 25 0 50" fill="none" stroke="#e4adb0" stroke-width="3" stroke-linecap="round"/>
+        <path class="purr-ring ring-two" d="M351 440q-22 16 0 32m-8-41q-34 25 0 50" fill="none" stroke="#e4adb0" stroke-width="3" stroke-linecap="round"/>
+        <g class="touch-zones" aria-hidden="true">
+          <ellipse class="touch-zone" data-action="pet" cx="451" cy="500" rx="74" ry="92" tabindex="0" role="button" aria-label="Pet the bunny for a soft purr" />
+          <ellipse class="touch-zone" data-action="nose" cx="450" cy="381" rx="18" ry="17" tabindex="0" role="button" aria-label="Touch the bunny’s nose for a sneeze" />
+          <ellipse class="touch-zone" data-action="ear" cx="405" cy="196" rx="27" ry="76" tabindex="0" role="button" aria-label="Touch an ear to make it twitch" />
+          <ellipse class="touch-zone" data-action="ear" cx="507" cy="194" rx="27" ry="75" tabindex="0" role="button" aria-label="Touch an ear to make it twitch" />
+          <ellipse class="touch-zone" data-action="head" cx="450" cy="347" rx="68" ry="31" tabindex="0" role="button" aria-label="Touch the bunny’s head to make it blink" />
+          <ellipse class="touch-zone" data-action="paw" cx="485" cy="603" rx="31" ry="17" tabindex="0" role="button" aria-label="Touch the bunny’s paw to make it wave" />
+        </g>
+      </g>
+
+      <g class="kiss" aria-hidden="true">
+        <path d="M455 382c-8-10-22 0-11 11l11 10 11-10c11-11-3-21-11-11z" fill="#dc8f9b"/>
+        <path d="M455 383c-4-5-11-2-10 3m17 4q3-5 0-8" fill="none" stroke="#f6d4d2" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </svg>

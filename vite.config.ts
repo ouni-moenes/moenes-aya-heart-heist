@@ -7,7 +7,7 @@ import tsConfigPaths from "vite-tsconfig-paths";
 export default defineConfig(({ command }) => ({
   // GitHub Pages project sites are served from /<repo-name>/, so CI sets
   // BASE_PATH to that. Local builds and dev stay at "/".
-  base: process.env.BASE_PATH ?? "/",
+  base: process.env["BASE_PATH"] ?? "/",
   css: { transformer: "lightningcss" },
   resolve: {
     alias: { "@": `${process.cwd()}/src` },
